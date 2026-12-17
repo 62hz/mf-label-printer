@@ -238,25 +238,12 @@ wheels = [
 [[package]]
 name = "dealpos-mcp"
 version = "0.1.0"
-source = { editable = "../../../dealpos-mcp" }
+source = { git = "https://github.com/62hz/dealpos-mcp#f87d30f2e727d2c6cba245bf314c871451d0c293" }
 dependencies = [
     { name = "httpx" },
     { name = "mcp" },
     { name = "pydantic-settings" },
-    { name = "python-dotenv" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "httpx", specifier = ">=0.27" },
-    { name = "mcp", specifier = ">=1.2.0,<2" },
-    { name = "pydantic-settings", specifier = ">=2.2" },
-    { name = "pytest", marker = "extra == 'dev'", specifier = ">=8" },
-    { name = "pytest-asyncio", marker = "extra == 'dev'", specifier = ">=0.23" },
-    { name = "python-dotenv", specifier = ">=1.0" },
-    { name = "respx", marker = "extra == 'dev'", specifier = ">=0.21" },
-]
-provides-extras = ["dev"]
 
 [[package]]
 name = "et-xmlfile"
@@ -491,7 +478,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "dealpos-mcp", editable = "../../../dealpos-mcp" },
+    { name = "dealpos-mcp", git = "https://github.com/62hz/dealpos-mcp" },
     { name = "openpyxl", specifier = ">=3.1.5" },
     { name = "pillow", specifier = ">=11" },
     { name = "python-barcode", specifier = ">=0.15" },

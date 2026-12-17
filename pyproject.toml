@@ -11,7 +11,7 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-dealpos-mcp = { path = "../../../dealpos-mcp", editable = true }
+dealpos-mcp = { git = "https://github.com/62hz/dealpos-mcp" }
 
 [dependency-groups]
 dev = [
